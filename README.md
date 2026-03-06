@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Anton 👋
 
-<!--
-**RegulDevelop/RegulDevelop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📱 iOS Developer
 
-Here are some ideas to get you started:
+I build iOS apps using **Swift** and **UIKit**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 📱 iOS Developer
+- 💻 Swift / UIKit
+- 📍 Kazakhstan
+
+---
+
+## 🛠 Tech Stack
+
+![Swift](https://img.shields.io/badge/Swift-orange?style=for-the-badge&logo=swift)
+![Xcode](https://img.shields.io/badge/Xcode-blue?style=for-the-badge&logo=xcode)
+![UIKit](https://img.shields.io/badge/UIKit-black?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-red?style=for-the-badge&logo=git)
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=antontyurin&show_icons=true&theme=tokyonight)
+
+---
+
+## 🔥 Most Used Languages
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=antontyurin&layout=compact&theme=tokyonight)
+
+---
+
+## 📱 My Projects
